@@ -1,0 +1,5 @@
+test,n_tests,n_significant
+RQ1 gap (style - content) > 0,21,21
+RQ2 T3 macro-F1 above independence reference,7,7
+RQ2 macro-F1 change from T0,21,21
+RQ3 round-to-round change,8,8
